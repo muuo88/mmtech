@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MM Solutions | Products</title>
+    <meta name="description" content="Browse quality products and practical bundles designed to support your work and daily life." />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="side-overlay" id="sideOverlay"></div>
+
+    <aside class="side-menu" id="sideMenu" aria-label="Mobile navigation">
+      <div class="side-menu-header">
+        <a href="index.html" class="brand" aria-label="MM Solutions home">
+          <span class="brand-mark">MM</span>
+          <span>MM Solutions</span>
+        </a>
+        <button class="side-close" id="sideClose" aria-label="Close menu">×</button>
+      </div>
+
+      <nav class="side-nav" aria-label="Side navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </aside>
+
+    <header class="topbar">
+      <div class="container nav">
+        <a href="index.html" class="brand" aria-label="MM Solutions home">
+          <span class="brand-mark">MM</span>
+          <span>MM Solutions</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-secondary">Book a Call</a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero compact-hero">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-tag">Featured products</div>
+            <h1>Practical products that make work easier.</h1>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="container products-grid">
+          <article class="product-card">
+            <div class="product-tag">Best Seller</div>
+            <h3>Growth Starter Kit</h3>
+            <p>A complete bundle for businesses ready to improve efficiency and reach more customers.</p>
+            <ul class="product-meta">
+              <li>Starter templates</li>
+              <li>Marketing essentials</li>
+              <li>Delivery support</li>
+            </ul>
+            <div class="product-price">
+              <div class="price">$89 <small>USD</small></div>
+              <a href="contact.html" class="btn btn-primary">Buy Now</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-tag">Popular</div>
+            <h3>Pro Service Bundle</h3>
+            <p>A premium package for professionals seeking reliable tools and strategic support.</p>
+            <ul class="product-meta">
+              <li>Priority access</li>
+              <li>Monthly guidance</li>
+              <li>Performance tracking</li>
+            </ul>
+            <div class="product-price">
+              <div class="price">$149 <small>USD</small></div>
+              <a href="contact.html" class="btn btn-primary">Buy Now</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-tag">New</div>
+            <h3>Business Essentials Pack</h3>
+            <p>Smart, ready-to-use solutions for smoother daily operations and stronger results.</p>
+            <ul class="product-meta">
+              <li>Optimized workflows</li>
+              <li>Easy onboarding</li>
+              <li>Work-ready tools</li>
+            </ul>
+            <div class="product-price">
+              <div class="price">$199 <small>USD</small></div>
+              <a href="contact.html" class="btn btn-primary">Buy Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-bar">
+        <div>© <span id="year"></span> MM Solutions. All rights reserved.</div>
+        <div>Services • Products • Support</div>
+      </div>
+    </footer>
+  </body>
+</html>
